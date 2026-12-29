@@ -18,7 +18,7 @@ Raw text → tokenization and normalization → text representation → classica
 
 Compares conventional text processing with sequence-aware models; choose the simplest approach appropriate to the task.
 
-Historical educational examples may require dependency adjustments. No shared benchmark or automated suite is established.
+Historical educational examples may require dependency adjustments.
 
 ## Repository structure
 
@@ -27,11 +27,3 @@ Historical educational examples may require dependency adjustments. No shared be
 ## Installation and usage
 
 Run selected notebooks in Jupyter with the dependencies used by that notebook, such as NLTK, scikit-learn, Gensim or TensorFlow.
-
-## Testing and benchmarks
-
-Historical educational examples may require dependency adjustments. No shared benchmark or automated suite is established.
-
-## License
-
-No explicit license file was identified in the repository root.
