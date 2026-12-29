@@ -2,11 +2,10 @@
 
 Notebook collection spanning text preprocessing, vector representations, sentiment analysis and recurrent neural networks.
 
-**Status:** Learning reference.
+## Implemented capabilities
 
-## Problem and approach
-
-Compares conventional text processing with sequence-aware models; choose the simplest approach appropriate to the task.
+- Implemented tokenization, text normalization and vector representation workflows.
+- Developed LSTM and bidirectional LSTM classification notebooks alongside sentiment analysis.
 
 ## Architecture / workflow
 
@@ -16,9 +15,7 @@ Raw text → tokenization and normalization → text representation → classica
 
 ## Advantages and trade-offs
 
-Compares conventional text processing with sequence-aware models; choose the simplest approach appropriate to the task.
-
-Historical educational examples may require dependency adjustments.
+Select classical or sequence-based methods according to task requirements. Earlier notebooks may require compatible dependency versions.
 
 ## Repository structure
 
