@@ -1,6 +1,6 @@
 # Natural Language Processing
 
-Notebook collection spanning text preprocessing, vector representations, sentiment analysis and recurrent neural networks.
+NLP implementations and experiments spanning text preprocessing, vector representations, sentiment analysis and recurrent neural networks.
 
 ## Implemented capabilities
 
